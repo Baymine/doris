@@ -1,0 +1,18 @@
+fe/fe-core/src/test/java/org/apache/doris/catalog/DropFunctionTest.java
+  h_20c07e3a422bf0 20,79-120
+fe/fe-core/src/test/java/org/apache/doris/catalog/GlobalFunctionMgrLegacyDbTest.java
+  h_20c07e3a422bf0 1-113
+fe/fe-core/src/main/java/org/apache/doris/catalog/GlobalFunctionMgr.java
+  h_20c07e3a422bf0 64-66,95,120,128-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ed17a7c104de3fc1fa6cc1fef9d4db4321f2cbf8",
+  "prompts": {},
+  "humans": {
+    "h_20c07e3a422bf0": {
+      "author": "Baymine <978176728@qq.com>"
+    }
+  }
+}
