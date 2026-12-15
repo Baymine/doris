@@ -1,0 +1,18 @@
+fe/fe-core/src/main/java/org/apache/doris/nereids/util/TypeCoercionUtils.java
+  h_20c07e3a422bf0 135,745-750
+fe/fe-core/src/test/java/org/apache/doris/nereids/trees/expressions/functions/scalar/CharacterLiteralWideningTest.java
+  h_20c07e3a422bf0 1-103
+fe/fe-core/src/test/java/org/apache/doris/nereids/util/TypeCoercionUtilsTest.java
+  h_20c07e3a422bf0 1423-1463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "461c28021df445c424b939e5ca1dbfef92adcfa2",
+  "prompts": {},
+  "humans": {
+    "h_20c07e3a422bf0": {
+      "author": "Baymine <978176728@qq.com>"
+    }
+  }
+}
