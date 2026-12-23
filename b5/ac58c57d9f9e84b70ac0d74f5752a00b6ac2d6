@@ -1,0 +1,16 @@
+fe/fe-core/src/main/java/org/apache/doris/datasource/scan/FileQueryScanNode.java
+  h_20c07e3a422bf0 557-564
+fe/fe-core/src/test/java/org/apache/doris/datasource/scan/FileQueryScanNodeTest.java
+  h_20c07e3a422bf0 24,26-27,33,39,59,62-63,79-84,125-133,707-989
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b5ac58c57d9f9e84b70ac0d74f5752a00b6ac2d6",
+  "prompts": {},
+  "humans": {
+    "h_20c07e3a422bf0": {
+      "author": "Baymine <978176728@qq.com>"
+    }
+  }
+}
