@@ -1,0 +1,16 @@
+fe/be-java-extensions/hadoop-hudi-scanner/src/main/java/org/apache/doris/hudi/HadoopHudiColumnValue.java
+  h_20c07e3a422bf0 34,223-231
+fe/be-java-extensions/hadoop-hudi-scanner/src/test/java/org/apache/doris/hudi/HadoopHudiColumnValueTest.java
+  h_20c07e3a422bf0 20,22,24-25,27-28,30-33,35-37,39-67,70,72-74,77-82,178-536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5357b5658b33ca86638198559e8221a5a7aa813d",
+  "prompts": {},
+  "humans": {
+    "h_20c07e3a422bf0": {
+      "author": "Baymine <978176728@qq.com>"
+    }
+  }
+}
